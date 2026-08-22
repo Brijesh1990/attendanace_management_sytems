@@ -100,7 +100,7 @@ export default function Login({ onLogin }) {
         </form>
 
         <p className="mt-5 text-sm text-slate-400">
-          Copyright © 2026 TOPS Technologies
+          Copyright © 2022- 2026 TOPS Technologies
         </p>
       </div>
     </main>
